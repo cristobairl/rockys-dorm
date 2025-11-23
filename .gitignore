@@ -1,0 +1,5 @@
+# Ignore the virtual environment folder
+venv/
+.env
+.streamlit/secrets.toml
+__pycache__/
